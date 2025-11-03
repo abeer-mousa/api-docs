@@ -1,0 +1,49 @@
+# Readme.io Configuration File
+# This file helps configure how Readme.io syncs with this repository
+
+version: "1.0"
+name: "Coretava API Documentation"
+
+# Category mapping - reflects the new folder structure
+categories:
+  - name: "Coretava API Documentation"
+    slug: "coretava-api-documentation"
+    path: "docs/coretava-api-docs"
+    files:
+      - "coretava-api-documentation.md"
+
+  - name: "Authentication"
+    slug: "authentication"
+    path: "docs/authentication"
+    files:
+      - "authentication.md"
+      - "service-account-key.md"
+      - "app-account-id.md"
+
+  - name: "Getting Started"
+    slug: "getting-started"
+    path: "docs/getting-started"
+    files:
+      - "getting-started.md"
+  
+  - name: "API Reference"
+    slug: "api-reference"
+    path: "docs/rest-apis"
+    files:
+      - "rest-apis.md"
+      - "products.md"
+      - "orders-hub.md"
+      - "users.md"
+      - "categories.md"
+      - "cart.md"
+      - "campaign-metrics.md"
+
+# Main documentation page
+homepage: "docs/coretava-api-docs/coretava-api-documentation.md"
+
+# Ignore patterns (if any)
+ignore:
+  - "README.md"
+  - "STRUCTURE_GUIDE.md"
+  - ".readme.yml"
+
